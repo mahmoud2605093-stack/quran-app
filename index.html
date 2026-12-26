@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>القرآن الكريم</title>
+ <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+<div id="brand">
+      <img id="app-logo" src="logo.png" alt="لوجو القرآن الكريم">
+      <h1>القرآن الكريم</h1>
+    </div>
+    <div>
+        <button id="font-inc-btn" type="button" title="تكبير الخط "ّّ>A+</button>
+        <button id="font-inc-btn" type="button" title="تصغير الخط">A-</button>
+        <button id="theme-btn" type="button">وضع ليلي</button>
+        <button id="go-bookmark-btn" type="button" hidden>اذهب للعلامه</button>
+        <button id="full-quran-btn" type="button">المصحف كامل</button>
+      <select id="surah-select"></select>
+    </div>
+  </header>
+ <section id="audio-bar">
+    <select id="reciter-select"></select>
+    <audio id="quran-audio" controls preload="none"></audio>
+ <button id="download-btn" type="button">تنزيل السوره</button>
+</section>
+  <main>
+    <h2 id="surah-title">جاري التحميل...</h2>
+    <div id="ayahs-container"></div>
+  </main>
+<div id="tafsir-modal" hidden>
+    <div id="tafsir-card">
+      <div id="tafsir-header">
+        <strong id="tafsir-title">التفسير الميسّر</strong>
+        <button id="tafsir-close" type="button">إغلاق</button>
+      </div>
+      <p id="tafsir-ayah"></p>
+      <p id="tafsir-text">جاري تحميل التفسير...</p>
+    <small id="tafsir-source">تفسير الجلالين</small>
+    </div>
+  </div>
+ <footer style="text-align:center; margin-top:20px; font-size:14px;">
+    <a href="privacy.html">سياسة الخصوصية</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

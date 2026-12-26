@@ -1,0 +1,305 @@
+body {
+  font-family: "Traditional Arabic", "Amiri", serif;
+  background-color: #f8f5ee;
+  color: #1f2937;
+  margin: 0;
+  padding: 16px;
+  line-height: 2.2;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 750px;
+  margin: 0 auto 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dfd7c5;
+}
+
+select {
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #c8beaa;
+}
+
+main {
+  max-width: 750px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+#surah-title {
+  text-align: center;
+  margin-top: 0;
+}
+
+#ayahs-container {
+  font-size: 26px;
+  text-align: justify;
+}
+
+.ayah-number {
+  font-size: 16px;
+  color: #0f766e;
+  margin: 0 6px;
+}
+#full-quran-btn {
+  font-size: 15px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #0f766e;
+  background-color: #0f766e;
+  color: #ffffff;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.full-surah-heading {
+  text-align: center;
+  font-size: 24px;
+  margin: 28px 0 12px;
+  padding-top: 16px;
+  border-top: 1px solid #dfd7c5;
+  color: #0f766e;
+}
+#go-bookmark-btn {
+  font-size: 15px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #b45309;
+  background-color: #fef3c7;
+  color: #92400e;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.ayah-item {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 2px 4px;
+}
+
+.ayah-item:hover {
+  background-color: #f3efe4;
+}
+
+.ayah-bookmarked {
+  background-color: #fde68a;
+}
+#font-inc-btn,
+#font-dec-btn,
+#theme-btn {
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #c8beaa;
+  background-color: #ffffff;
+  color: #1f2937;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+body.dark-mode {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+body.dark-mode main {
+  background-color: #1f2937;
+}
+
+body.dark-mode header {
+  border-bottom-color: #374151;
+}
+
+body.dark-mode select,
+body.dark-mode #font-inc-btn,
+body.dark-mode #font-dec-btn,
+body.dark-mode #theme-btn {
+  background-color: #374151;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+body.dark-mode .ayah-number,
+body.dark-mode .full-surah-heading {
+  color: #5eead4;
+}
+
+body.dark-mode .full-surah-heading {
+  border-top-color: #374151;
+}
+
+body.dark-mode .ayah-item:hover {
+  background-color: #374151;
+}
+
+body.dark-mode .ayah-bookmarked {
+  background-color: #78350f;
+  color: #fef3c7;
+}
+#audio-bar {
+  max-width: 750px;
+  margin: 0 auto 16px;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #dfd7c5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+#quran-audio {
+  flex: 1;
+  min-width: 240px;
+  height: 38px;
+}
+
+body.dark-mode #audio-bar {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+#download-btn {
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #0f766e;
+  background-color: #0f766e;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+#download-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+body.dark-mode #download-btn {
+  background-color: #0d9488;
+  border-color: #14b8a6;
+}
+#tafsir-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 1000;
+}
+
+#tafsir-modal[hidden] {
+  display: none;
+}
+
+#tafsir-card {
+  width: 100%;
+  max-width: 560px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: #ffffff;
+  color: #1f2937;
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid #dfd7c5;
+}
+
+#tafsir-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dfd7c5;
+}
+
+#tafsir-close {
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  border: 1px solid #c8beaa;
+  background: #f8f5ee;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+#tafsir-ayah {
+  font-size: 20px;
+  color: #0f766e;
+  margin: 12px 0 8px;
+}
+
+#tafsir-text {
+  font-size: 18px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+body.dark-mode #tafsir-card {
+  background: #1f2937;
+  color: #f3f4f6;
+  border-color: #374151;
+}
+
+body.dark-mode #tafsir-header {
+  border-bottom-color: #374151;
+}
+
+body.dark-mode #tafsir-close {
+  background: #374151;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+body.dark-mode #tafsir-ayah {
+  color: #5eead4;
+}
+#tafsir-source {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #6b7280;
+  text-align: left;
+}
+
+body.dark-mode #tafsir-source {
+  color: #9ca3af;
+}
+#brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#brand h1 {
+  margin: 0;
+}
+
+#app-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  object-fit: cover;
+  transform: scale(1.25);
+}
+header {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#brand {
+  flex-shrink: 0;
+}
+
+#brand h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
