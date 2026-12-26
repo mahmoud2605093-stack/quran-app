@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>القرآن الكريم</title>
  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f5132">
+ <link rel="stylesheet" href="style.css">
 </head>
 <body>
  <header>
@@ -46,5 +48,11 @@
     <a href="privacy.html">سياسة الخصوصية</a>
   </footer>
   <script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+  }
+</script>
 </body>
+
 </html>
